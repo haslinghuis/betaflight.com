@@ -134,6 +134,8 @@ ATTRS{idVendor}=="314b", ATTRS{idProduct}=="5740", ENV{ID_MM_DEVICE_IGNORE}="1"
 ATTRS{idVendor}=="3997", ATTRS{idProduct}=="5740", ENV{ID_MM_DEVICE_IGNORE}="1"
 # UM32 VCP
 ATTRS{idVendor}=="396a", ATTRS{idProduct}=="1000", ENV{ID_MM_DEVICE_IGNORE}="1"
+# NXP i.MX RT VCP
+ATTRS{idVendor}=="1fc9", ATTRS{idProduct}=="8371", ENV{ID_MM_DEVICE_IGNORE}="1"
 # RP2350 (Raspberry Pi Pico) VCP
 ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="0009", ENV{ID_MM_DEVICE_IGNORE}="1"
 
